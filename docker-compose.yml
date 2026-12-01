@@ -3,7 +3,7 @@
 # Die Datenbank ist nur für die App erreichbar (kein Port nach außen).
 services:
   app:
-    image: ghcr.io/matthiasknauff/scola:test-3d76e9b
+    image: ghcr.io/matthiasknauff/scola:test-b9a04fd
     container_name: scola-test
     restart: unless-stopped
     depends_on:
@@ -28,7 +28,7 @@ services:
 
   # Dateidienst: die Schulablage im eigenen Volume (ab Werk) oder ein Dateiserver über SMB. Nur für die App erreichbar (kein Port nach außen).
   dateidienst:
-    image: ghcr.io/matthiasknauff/scola-dateidienst:test-3d76e9b
+    image: ghcr.io/matthiasknauff/scola-dateidienst:test-b9a04fd
     container_name: scola-test-dateidienst
     restart: unless-stopped
     environment:
@@ -57,7 +57,7 @@ services:
 
   # Druckdienst: macht aus der fertigen Seite das PDF (Chromium ohne Fenster). Nur für die App erreichbar, merkt sich nichts.
   druckdienst:
-    image: ghcr.io/matthiasknauff/scola-druckdienst:test-3d76e9b
+    image: ghcr.io/matthiasknauff/scola-druckdienst:test-b9a04fd
     container_name: scola-test-druckdienst
     restart: unless-stopped
     environment:
@@ -67,7 +67,7 @@ services:
   # KI-Ausgang: die eine Stelle, die mit einer KI spricht (Ollama im Büro oder Anbieter außerhalb). Nur für die App
   # erreichbar, merkt sich nichts. Ohne eingerichtete KI-Anbindung (Verwaltung → KI) geht hier nichts hinaus.
   kidienst:
-    image: ghcr.io/matthiasknauff/scola-kidienst:test-3d76e9b
+    image: ghcr.io/matthiasknauff/scola-kidienst:test-b9a04fd
     container_name: scola-test-kidienst
     restart: unless-stopped
     environment:
